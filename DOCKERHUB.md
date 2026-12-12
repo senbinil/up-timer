@@ -1,3 +1,8 @@
+<!-- markdownlint-disable MD041 -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/senbinil/up-timer/main/public/icon.png" width="128" alt="UpTimer">
+</p>
+
 # UpTimer
 
 Self-hosted uptime monitoring with real-time dashboards, instant alerts, and public status pages. Ships as a single container: SQLite by default, SolidQueue running in-process, no Redis or external workers to operate.
