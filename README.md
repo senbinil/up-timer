@@ -1,4 +1,7 @@
-# UpTimer
+<h1 align="center">
+  <img src="https://raw.githubusercontent.com/senbinil/up-timer/main/public/icon.png" width="64" alt=""><br>
+  UpTimer
+</h1>
 
 [![CI](https://img.shields.io/github/actions/workflow/status/senbinil/up-timer/ci.yml)](https://github.com/senbinil/up-timer/actions) [![Docker Pulls](https://img.shields.io/docker/pulls/senbinil/up-timer)](https://hub.docker.com/r/senbinil/up-timer) [![Docker Image Size](https://img.shields.io/docker/image-size/senbinil/up-timer)](https://hub.docker.com/r/senbinil/up-timer) [![Docker Version](https://img.shields.io/docker/v/senbinil/up-timer?sort=semver)](https://hub.docker.com/r/senbinil/up-timer) [![License](https://img.shields.io/github/license/senbinil/up-timer)](https://github.com/senbinil/up-timer/blob/main/LICENSE) [![Ruby](https://img.shields.io/badge/Ruby-4.0.10-red)](https://www.ruby-lang.org)
 
