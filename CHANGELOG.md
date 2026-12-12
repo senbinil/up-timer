@@ -2,6 +2,42 @@
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-12
+
+### Security
+
+- Bump `rack` from 3.2.8 to 3.2.9 (transitive), fixing:
+  - CVE-2026-142590
+  - CVE-2026-142594
+- Bump `websocket-driver` from 0.8.2 to 0.9.2 and `websocket-extensions` to 0.3.0 (transitive), fixing:
+  - GHSA-pf93-24xc-xgxc
+  - CVE-2026-140015
+  - CVE-2026-144293
+  - CVE-2026-144294
+- Bump `addressable` from 2.9.2 to 2.10.0 (transitive), fixing 14 advisories
+  (CVE-2026-141524 through CVE-2026-141536) covering template variable
+  reassignment, ReDoS in URI templates, IDNA and bidi host spoofing in
+  `display_uri`, and `URI#origin=`/`URI#hostname` parsing
+
+### Dependencies
+
+- Bump puma from 8.1.2 to 8.1.4
+- Bump resend from 1.20.0 to 1.22.0
+- Bump selenium-webdriver from 4.53.0 to 4.54.0
+- Bump image_processing from 2.2.0 to 2.2.2
+- Bump pagy from 43.8.5 to 43.8.9
+- Bump tilt from 2.9.0 to 2.10.0
+- Bump mailgun-ruby from 1.4.6 to 1.4.7
+- Bump chartkick from 5.3.0 to 5.3.1
+
+### Documentation
+
+- Sync a container-focused overview to Docker Hub from `DOCKERHUB.md` (#210)
+- Bump the Docker Hub description action to v5 (#211)
+- Document the guided installer in the Docker Hub overview (#212)
+- Add a shield logo hero header to `README.md` (#224)
+- Add a ready-to-upload Docker Hub avatar asset (#226)
+
 ## [0.6.1] - 2026-11-28
 
 ### Security
