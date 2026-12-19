@@ -2,6 +2,26 @@
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-19
+
+### Security
+
+- Bump `crass` from 1.0.8 to 1.0.10 (transitive via `loofah`), fixing:
+  - `preserve_hacks` incorrectly tokenizes `*` within names, enabling CSS sanitizer bypass (GHSA-cpc4-vxpc-8mf7)
+  - Incorrect serialization of adjacent tokens enables CSS sanitizer bypass (GHSA-r354-rvfx-wqvc)
+
+### Dependencies
+
+- Bump puma from 8.1.4 to 8.2.0
+- Bump resend from 1.22.0 to 1.23.1
+- Bump image_processing from 2.2.2 to 2.3.1 and update the Gemfile requirement to `~> 2.3`
+- Bump net-imap from 0.6.8 to 0.6.9
+- Bump selenium-webdriver from 4.54.0 to 4.55.0
+- Bump mini_magick from 5.4.0 to 5.4.1
+- Bump pg from 1.7.0 to 1.7.1
+- Bump debug from 1.11.1 to 1.11.2
+- Update transitive/default gems: bigdecimal 4.1.3 to 4.1.4, date 3.6.0 to 3.7.1, erb 6.0.7 to 6.1.0, io-console 0.9.5 to 0.9.6, prism 2.1.0 to 2.3.0, rbs 4.2.0 to 4.3.0, and reline 0.7.0 to 0.8.0
+
 ## [0.6.2] - 2026-12-12
 
 ### Security
